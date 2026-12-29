@@ -1,130 +1,484 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "1.0.0",
+  "catalogVersion": "1.1.0",
   "status": "public-catalog",
   "packs": [
     {
-      "id": "original-pulse",
+      "id": "c68c32768f014ace8bdc39096fcb4795",
       "version": "1.0.0",
-      "name": "能量脈衝",
-      "description": "亮藍環形能量擴散，搭配短促節拍。",
-      "source": "original-demo",
+      "name": "吐槽",
+      "description": "烏鴉飛過的吐槽反應。",
+      "source": "creator-supplied-installed",
       "category": "互動",
-      "trigger": "拍手",
+      "trigger": "吐槽",
       "thumbnail": {
-        "url": "https://about0122.github.io/streamfx-library/assets/pulse.png",
-        "path": "pulse.png",
+        "url": "https://about0122.github.io/streamfx-library/assets/roast.png",
+        "path": "roast.png",
         "mime": "image/png",
-        "bytes": 22888,
-        "sha256": "9b26714e9965cc4b227f2c07ae1893aa6d570e71d72b1e9082b2507000f99cdf"
+        "bytes": 35842,
+        "sha256": "3784ee047e49d961aa784ad55b7247e35e590eba9e3f584dd097a562ff6261fb"
       },
       "media": {
-        "url": "https://about0122.github.io/streamfx-library/assets/pulse.webm",
-        "path": "pulse.webm",
+        "url": "https://about0122.github.io/streamfx-library/assets/roast.webm",
+        "path": "roast.webm",
         "mime": "video/webm",
-        "bytes": 655360,
-        "sha256": "839e64e0f49740cb5b388cc673f12d166138eb609b72c19a62ab433e4e72efae",
-        "durationMs": 2000,
-        "width": 1920,
-        "height": 1080,
-        "transparent": true
+        "bytes": 1476636,
+        "sha256": "31121cf5dd0fa134dd4ca089e7ea6c892b6c954011db22e61e6d8d14dc006225",
+        "durationMs": 3600,
+        "containerDurationMs": 3608,
+        "width": 1280,
+        "height": 720,
+        "transparent": true,
+        "embeddedAudio": true,
+        "audioCodec": "opus",
+        "originalWidth": 1280,
+        "originalHeight": 720
       },
-      "audio": {
-        "url": "https://about0122.github.io/streamfx-library/assets/pulse.wav",
-        "path": "pulse.wav",
-        "mime": "audio/wav",
-        "bytes": 96044,
-        "sha256": "51430096bd165c8b8793b278a400f6d4236a7261a93564341ba2998ee200a053",
-        "durationMs": 2000
-      },
+      "audio": null,
       "rights": {
-        "license": "CC0-1.0",
-        "author": "核能棒素材庫原創測試",
-        "permission": "原創測試素材；可於直播使用與分享"
+        "license": "creator-supplied",
+        "author": "素材提供者：核能棒",
+        "permission": "由使用者提供現有素材並明確要求公開分享；原作品權利歸原權利人。"
       },
-      "downloadUrl": "https://about0122.github.io/streamfx-library/assets/pulse.zip"
+      "downloadUrl": "https://about0122.github.io/streamfx-library/assets/roast.zip"
     },
     {
-      "id": "original-alert",
+      "id": "918ec113c2fb4b8c8b373f8ef00fc758",
       "version": "1.0.0",
-      "name": "警示訊號",
-      "description": "琥珀色六角警示框與脈動光帶。",
-      "source": "original-demo",
+      "name": "打臉",
+      "description": "金色打臉字樣。",
+      "source": "creator-supplied-installed",
+      "category": "互動",
+      "trigger": "打臉",
+      "thumbnail": {
+        "url": "https://about0122.github.io/streamfx-library/assets/slap.png",
+        "path": "slap.png",
+        "mime": "image/png",
+        "bytes": 191543,
+        "sha256": "4c3b8198dd4460749149839b2e59c0996423ef9f8ab75f4f0812d32ec7dfd409"
+      },
+      "media": {
+        "url": "https://about0122.github.io/streamfx-library/assets/slap.webm",
+        "path": "slap.webm",
+        "mime": "video/webm",
+        "bytes": 3669717,
+        "sha256": "de698a72444199963202cdb225fcd1afea6b0db4c4a2ef488d119309875ee41b",
+        "durationMs": 2600,
+        "containerDurationMs": 2608,
+        "width": 1280,
+        "height": 720,
+        "transparent": true,
+        "embeddedAudio": true,
+        "audioCodec": "opus",
+        "originalWidth": 1280,
+        "originalHeight": 720
+      },
+      "audio": null,
+      "rights": {
+        "license": "creator-supplied",
+        "author": "素材提供者：核能棒",
+        "permission": "由使用者提供現有素材並明確要求公開分享；原作品權利歸原權利人。"
+      },
+      "downloadUrl": "https://about0122.github.io/streamfx-library/assets/slap.zip"
+    },
+    {
+      "id": "ac23d2814afd4f2e89fe6b9981a7b160",
+      "version": "1.0.0",
+      "name": "警報",
+      "description": "紅色聊天室警報。",
+      "source": "creator-supplied-installed",
       "category": "提醒",
       "trigger": "警報",
       "thumbnail": {
-        "url": "https://about0122.github.io/streamfx-library/assets/alert.png",
-        "path": "alert.png",
+        "url": "https://about0122.github.io/streamfx-library/assets/siren.png",
+        "path": "siren.png",
         "mime": "image/png",
-        "bytes": 11423,
-        "sha256": "36b3781d7b0a85c401ead2f1d23f1ead2d8c893289f52249d204d90cb0ba820d"
+        "bytes": 91017,
+        "sha256": "36071c860a98f640d755de98f0e03e46dff2c177f451bfdb9f9881b16f6cd709"
       },
       "media": {
-        "url": "https://about0122.github.io/streamfx-library/assets/alert.webm",
-        "path": "alert.webm",
+        "url": "https://about0122.github.io/streamfx-library/assets/siren.webm",
+        "path": "siren.webm",
         "mime": "video/webm",
-        "bytes": 313441,
-        "sha256": "78aeffead87c41faa9c0000b9fcfa0eb59735aa42ee1efb5bb9d56e6cecbdc1b",
-        "durationMs": 2000,
-        "width": 1920,
-        "height": 1080,
-        "transparent": true
+        "bytes": 1800235,
+        "sha256": "add8c605ac71dd5890ce128ab14600d1eeaf7fe0e46c4d6302c4f99647748658",
+        "durationMs": 3600,
+        "containerDurationMs": 3608,
+        "width": 1280,
+        "height": 720,
+        "transparent": true,
+        "embeddedAudio": true,
+        "audioCodec": "opus",
+        "originalWidth": 1280,
+        "originalHeight": 720
       },
-      "audio": {
-        "url": "https://about0122.github.io/streamfx-library/assets/alert.wav",
-        "path": "alert.wav",
-        "mime": "audio/wav",
-        "bytes": 96044,
-        "sha256": "dd75b7a49eb597cd35455073025d8947c14fe0cda3f4ca4e7f5df3655422f157",
-        "durationMs": 2000
-      },
+      "audio": null,
       "rights": {
-        "license": "CC0-1.0",
-        "author": "核能棒素材庫原創測試",
-        "permission": "原創測試素材；可於直播使用與分享"
+        "license": "creator-supplied",
+        "author": "素材提供者：核能棒",
+        "permission": "由使用者提供現有素材並明確要求公開分享；原作品權利歸原權利人。"
       },
-      "downloadUrl": "https://about0122.github.io/streamfx-library/assets/alert.zip"
+      "downloadUrl": "https://about0122.github.io/streamfx-library/assets/siren.zip"
     },
     {
-      "id": "original-atom",
+      "id": "e6961d73859f48078df3813cdec7d5a2",
       "version": "1.0.0",
-      "name": "原子閃耀",
-      "description": "三軸環繞的亮藍原子軌道與核心點亮。",
-      "source": "original-demo",
+      "name": "科普",
+      "description": "核能棒科普時間。",
+      "source": "creator-supplied-installed",
       "category": "科普",
       "trigger": "科普",
       "thumbnail": {
-        "url": "https://about0122.github.io/streamfx-library/assets/atom.png",
-        "path": "atom.png",
+        "url": "https://about0122.github.io/streamfx-library/assets/science.png",
+        "path": "science.png",
         "mime": "image/png",
-        "bytes": 19237,
-        "sha256": "61653e70b88d94ee4dc5744bc7ddb9901c767119ff38d23107e1342d3e48367f"
+        "bytes": 85000,
+        "sha256": "0eb8b68185faa88cc9973072b93730f730a0a8b5738bc1ad9b151b6b6702d6b1"
       },
       "media": {
-        "url": "https://about0122.github.io/streamfx-library/assets/atom.webm",
-        "path": "atom.webm",
+        "url": "https://about0122.github.io/streamfx-library/assets/science.webm",
+        "path": "science.webm",
         "mime": "video/webm",
-        "bytes": 181752,
-        "sha256": "b80899d7f56c061ecb76b56da0691f547d7a5dbad5669cb0c502a57765c74e72",
-        "durationMs": 2000,
+        "bytes": 2364143,
+        "sha256": "64cfed1d5cef72f809e59742ecf50660ce8bbcfd4951db27da7d7f6121278847",
+        "durationMs": 4600,
+        "containerDurationMs": 4608,
+        "width": 1280,
+        "height": 720,
+        "transparent": true,
+        "embeddedAudio": true,
+        "audioCodec": "opus",
+        "originalWidth": 1280,
+        "originalHeight": 720
+      },
+      "audio": null,
+      "rights": {
+        "license": "creator-supplied",
+        "author": "素材提供者：核能棒",
+        "permission": "由使用者提供現有素材並明確要求公開分享；原作品權利歸原權利人。"
+      },
+      "downloadUrl": "https://about0122.github.io/streamfx-library/assets/science.zip",
+      "supplementaryAudio": {
+        "url": "https://about0122.github.io/streamfx-library/assets/science-fallback.ogg",
+        "path": "science-fallback.ogg",
+        "mime": "audio/ogg",
+        "bytes": 50356,
+        "sha256": "10a4eeb5b8b27d96d46ebbb8167a6fdcaf3e0b1ea27460db19ec78c80528dcd6",
+        "durationMs": 4621,
+        "playback": "alternate-only"
+      }
+    },
+    {
+      "id": "df101785ce1a43d389e91f896fdae9c2",
+      "version": "1.0.0",
+      "name": "核爆",
+      "description": "火焰蘑菇雲動畫。",
+      "source": "creator-supplied-installed",
+      "category": "互動",
+      "trigger": "核爆",
+      "thumbnail": {
+        "url": "https://about0122.github.io/streamfx-library/assets/nuclear-blast.png",
+        "path": "nuclear-blast.png",
+        "mime": "image/png",
+        "bytes": 269698,
+        "sha256": "9da1ee3681aa7ab2ff2e1dd67bd9bd150932d2d840ff175e3f26fdccba4183bc"
+      },
+      "media": {
+        "url": "https://about0122.github.io/streamfx-library/assets/nuclear-blast.webm",
+        "path": "nuclear-blast.webm",
+        "mime": "video/webm",
+        "bytes": 9009548,
+        "sha256": "3f20a458d2290a822bdc3615078f929e81b894c2e99373597f0fa2df7c83c9b3",
+        "durationMs": 4800,
+        "containerDurationMs": 4808,
+        "width": 1280,
+        "height": 720,
+        "transparent": true,
+        "embeddedAudio": true,
+        "audioCodec": "opus",
+        "originalWidth": 1280,
+        "originalHeight": 720
+      },
+      "audio": null,
+      "rights": {
+        "license": "creator-supplied",
+        "author": "素材提供者：核能棒",
+        "permission": "由使用者提供現有素材並明確要求公開分享；原作品權利歸原權利人。"
+      },
+      "downloadUrl": "https://about0122.github.io/streamfx-library/assets/nuclear-blast.zip"
+    },
+    {
+      "id": "ac66c98024cc482c86b8196dad41c0a3",
+      "version": "1.0.0",
+      "name": "哭",
+      "description": "哭泣表情反應。",
+      "source": "creator-supplied-installed",
+      "category": "互動",
+      "trigger": "哭",
+      "thumbnail": {
+        "url": "https://about0122.github.io/streamfx-library/assets/cry.png",
+        "path": "cry.png",
+        "mime": "image/png",
+        "bytes": 49802,
+        "sha256": "7994f631f72ebe63dc9a7434f29c20798d579bbdb090af1a05dc906502131180"
+      },
+      "media": {
+        "url": "https://about0122.github.io/streamfx-library/assets/cry.webm",
+        "path": "cry.webm",
+        "mime": "video/webm",
+        "bytes": 538418,
+        "sha256": "35cfb39bcb165d69a31b12a99f46cd84a1e6561e5981bf63a4ed71a311220f06",
+        "durationMs": 3000,
+        "containerDurationMs": 3008,
+        "width": 1280,
+        "height": 720,
+        "transparent": true,
+        "embeddedAudio": true,
+        "audioCodec": "opus",
+        "originalWidth": 1280,
+        "originalHeight": 720
+      },
+      "audio": null,
+      "rights": {
+        "license": "creator-supplied",
+        "author": "素材提供者：核能棒",
+        "permission": "由使用者提供現有素材並明確要求公開分享；原作品權利歸原權利人。"
+      },
+      "downloadUrl": "https://about0122.github.io/streamfx-library/assets/cry.zip"
+    },
+    {
+      "id": "f308c68a15a547ffadd2d250bb4ab347",
+      "version": "1.0.0",
+      "name": "哩系哩靠",
+      "description": "哩系哩靠的聊天室反應。",
+      "source": "creator-supplied-installed",
+      "category": "互動",
+      "trigger": "你在哭嗎",
+      "thumbnail": {
+        "url": "https://about0122.github.io/streamfx-library/assets/you-crying.png",
+        "path": "you-crying.png",
+        "mime": "image/png",
+        "bytes": 53020,
+        "sha256": "f5aea5bbd3459eea799779f736d474608e2849f9737efd8f0ae6f02b700ff8c2"
+      },
+      "media": {
+        "url": "https://about0122.github.io/streamfx-library/assets/you-crying.webm",
+        "path": "you-crying.webm",
+        "mime": "video/webm",
+        "bytes": 325223,
+        "sha256": "cce6a05adc1c363d6bb3d60edf57db40ad57b594063cdde1a8b5309316bbdfdc",
+        "durationMs": 1700,
+        "containerDurationMs": 1708,
+        "width": 1280,
+        "height": 720,
+        "transparent": true,
+        "embeddedAudio": true,
+        "audioCodec": "opus",
+        "originalWidth": 1280,
+        "originalHeight": 720
+      },
+      "audio": null,
+      "rights": {
+        "license": "creator-supplied",
+        "author": "素材提供者：核能棒",
+        "permission": "由使用者提供現有素材並明確要求公開分享；原作品權利歸原權利人。"
+      },
+      "downloadUrl": "https://about0122.github.io/streamfx-library/assets/you-crying.zip"
+    },
+    {
+      "id": "cb1bed15013741f989edc125c623672b",
+      "version": "1.0.0",
+      "name": "鼓掌",
+      "description": "拍手鼓掌反應。",
+      "source": "creator-supplied-installed",
+      "category": "互動",
+      "trigger": "拍手",
+      "thumbnail": {
+        "url": "https://about0122.github.io/streamfx-library/assets/applause.png",
+        "path": "applause.png",
+        "mime": "image/png",
+        "bytes": 57350,
+        "sha256": "40641a2880d4d1cf6a2a9ec5b264a4617a0a8acf9fc41af1bd244c3335b1dfc2"
+      },
+      "media": {
+        "url": "https://about0122.github.io/streamfx-library/assets/applause.webm",
+        "path": "applause.webm",
+        "mime": "video/webm",
+        "bytes": 1002313,
+        "sha256": "cd6755e8e748267ea9e6bc99620a8b618fc807b102367b61f3b1c1b8b40308b8",
+        "durationMs": 4000,
+        "containerDurationMs": 4008,
         "width": 1920,
         "height": 1080,
-        "transparent": true
+        "transparent": true,
+        "embeddedAudio": true,
+        "audioCodec": "opus",
+        "originalWidth": 1920,
+        "originalHeight": 1080
       },
-      "audio": {
-        "url": "https://about0122.github.io/streamfx-library/assets/atom.wav",
-        "path": "atom.wav",
-        "mime": "audio/wav",
-        "bytes": 96044,
-        "sha256": "bd16748ddb8130d4aedf17f41c93b45a007eef6880bb63494fcc73fdda71af9b",
-        "durationMs": 2000
-      },
+      "audio": null,
       "rights": {
-        "license": "CC0-1.0",
-        "author": "核能棒素材庫原創測試",
-        "permission": "原創測試素材；可於直播使用與分享"
+        "license": "creator-supplied",
+        "author": "素材提供者：核能棒",
+        "permission": "由使用者提供現有素材並明確要求公開分享；原作品權利歸原權利人。"
       },
-      "downloadUrl": "https://about0122.github.io/streamfx-library/assets/atom.zip"
+      "downloadUrl": "https://about0122.github.io/streamfx-library/assets/applause.zip"
+    },
+    {
+      "id": "82ed33e6e41a4774aab26f1b39db54a5",
+      "version": "1.0.0",
+      "name": "不是喔",
+      "description": "不是喔的聊天室反應。",
+      "source": "creator-supplied-installed",
+      "category": "互動",
+      "trigger": "不是喔",
+      "thumbnail": {
+        "url": "https://about0122.github.io/streamfx-library/assets/no-not.png",
+        "path": "no-not.png",
+        "mime": "image/png",
+        "bytes": 47887,
+        "sha256": "966f880b6b7289e270ccfba21062a3ba0be0ede96072aea91c74b0deb7245bf0"
+      },
+      "media": {
+        "url": "https://about0122.github.io/streamfx-library/assets/no-not.webm",
+        "path": "no-not.webm",
+        "mime": "video/webm",
+        "bytes": 1112776,
+        "sha256": "5c8fba847dad583f7bad9b6d0bccd4ef2d416763371bb9efa959bb94b205ffef",
+        "durationMs": 2400,
+        "containerDurationMs": 2408,
+        "width": 1920,
+        "height": 1080,
+        "transparent": true,
+        "embeddedAudio": true,
+        "audioCodec": "opus",
+        "originalWidth": 1920,
+        "originalHeight": 1080
+      },
+      "audio": null,
+      "rights": {
+        "license": "creator-supplied",
+        "author": "素材提供者：核能棒",
+        "permission": "由使用者提供現有素材並明確要求公開分享；原作品權利歸原權利人。"
+      },
+      "downloadUrl": "https://about0122.github.io/streamfx-library/assets/no-not.zip"
+    },
+    {
+      "id": "ec00a23bb86544aca7030b982ca4c7da",
+      "version": "1.0.0",
+      "name": "太離譜了",
+      "description": "太離譜了的聊天室反應。",
+      "source": "creator-supplied-installed",
+      "category": "互動",
+      "trigger": "太離譜了",
+      "thumbnail": {
+        "url": "https://about0122.github.io/streamfx-library/assets/outrageous.png",
+        "path": "outrageous.png",
+        "mime": "image/png",
+        "bytes": 29449,
+        "sha256": "a12d54a981ea8c55367fb2ccc951af77279e6f910e4ef239c0da03532968a6c6"
+      },
+      "media": {
+        "url": "https://about0122.github.io/streamfx-library/assets/outrageous.webm",
+        "path": "outrageous.webm",
+        "mime": "video/webm",
+        "bytes": 1386039,
+        "sha256": "09c6d9f934942d7f3fa228cdbbeea63e6965278a5fbf5f9fe6ebd935b19ef14c",
+        "durationMs": 3600,
+        "containerDurationMs": 3608,
+        "width": 1920,
+        "height": 1080,
+        "transparent": true,
+        "embeddedAudio": true,
+        "audioCodec": "opus",
+        "originalWidth": 1920,
+        "originalHeight": 1080
+      },
+      "audio": null,
+      "rights": {
+        "license": "creator-supplied",
+        "author": "素材提供者：核能棒",
+        "permission": "由使用者提供現有素材並明確要求公開分享；原作品權利歸原權利人。"
+      },
+      "downloadUrl": "https://about0122.github.io/streamfx-library/assets/outrageous.zip"
+    },
+    {
+      "id": "68aeadff37904be9ac90db201bd01715",
+      "version": "1.0.0",
+      "name": "問號",
+      "description": "問號與疑惑反應。",
+      "source": "creator-supplied-installed",
+      "category": "互動",
+      "trigger": "問號",
+      "thumbnail": {
+        "url": "https://about0122.github.io/streamfx-library/assets/question.png",
+        "path": "question.png",
+        "mime": "image/png",
+        "bytes": 68372,
+        "sha256": "1f247538fac461d32b79c12da6662d85200be55d4ddbadffc06f9930f01d8792"
+      },
+      "media": {
+        "url": "https://about0122.github.io/streamfx-library/assets/question.webm",
+        "path": "question.webm",
+        "mime": "video/webm",
+        "bytes": 2216358,
+        "sha256": "c624cbc5a89bee3fb821353f4d6ab7a40cba5848e11d07231e5c3e6bef480cdf",
+        "durationMs": 3600,
+        "containerDurationMs": 3608,
+        "width": 1920,
+        "height": 1080,
+        "transparent": true,
+        "embeddedAudio": true,
+        "audioCodec": "opus",
+        "originalWidth": 1920,
+        "originalHeight": 1080
+      },
+      "audio": null,
+      "rights": {
+        "license": "creator-supplied",
+        "author": "素材提供者：核能棒",
+        "permission": "由使用者提供現有素材並明確要求公開分享；原作品權利歸原權利人。"
+      },
+      "downloadUrl": "https://about0122.github.io/streamfx-library/assets/question.zip"
+    },
+    {
+      "id": "37f54fe5aec8464bb32d00ce444a0db6",
+      "version": "1.0.0",
+      "name": "You're Goddamn Right",
+      "description": "You're Goddamn Right 的聊天室反應。",
+      "source": "creator-supplied-installed",
+      "category": "互動",
+      "trigger": "你說的對",
+      "thumbnail": {
+        "url": "https://about0122.github.io/streamfx-library/assets/goddamn-right.png",
+        "path": "goddamn-right.png",
+        "mime": "image/png",
+        "bytes": 41024,
+        "sha256": "c8fc369c1917776fdf6429a68342257177077ecbfeda872883818ac261fc3d68"
+      },
+      "media": {
+        "url": "https://about0122.github.io/streamfx-library/assets/goddamn-right.webm",
+        "path": "goddamn-right.webm",
+        "mime": "video/webm",
+        "bytes": 326879,
+        "sha256": "ab5e2029deb39aa113e4176aca1ccd431b998bc9c44c8b1965f346926b08bba1",
+        "durationMs": 2700,
+        "containerDurationMs": 2708,
+        "width": 1920,
+        "height": 1080,
+        "transparent": true,
+        "embeddedAudio": true,
+        "audioCodec": "opus",
+        "originalWidth": 1920,
+        "originalHeight": 1080
+      },
+      "audio": null,
+      "rights": {
+        "license": "creator-supplied",
+        "author": "素材提供者：核能棒",
+        "permission": "由使用者提供現有素材並明確要求公開分享；原作品權利歸原權利人。"
+      },
+      "downloadUrl": "https://about0122.github.io/streamfx-library/assets/goddamn-right.zip"
     }
   ]
 }
