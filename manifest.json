@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "1.0.0",
+  "status": "public-catalog",
+  "packs": [
+    {
+      "id": "original-pulse",
+      "version": "1.0.0",
+      "name": "能量脈衝",
+      "description": "亮藍環形能量擴散，搭配短促節拍。",
+      "source": "original-demo",
+      "category": "互動",
+      "trigger": "拍手",
+      "thumbnail": {
+        "url": "https://about0122.github.io/streamfx-library/assets/pulse.png",
+        "path": "pulse.png",
+        "mime": "image/png",
+        "bytes": 22888,
+        "sha256": "9b26714e9965cc4b227f2c07ae1893aa6d570e71d72b1e9082b2507000f99cdf"
+      },
+      "media": {
+        "url": "https://about0122.github.io/streamfx-library/assets/pulse.webm",
+        "path": "pulse.webm",
+        "mime": "video/webm",
+        "bytes": 655360,
+        "sha256": "839e64e0f49740cb5b388cc673f12d166138eb609b72c19a62ab433e4e72efae",
+        "durationMs": 2000,
+        "width": 1920,
+        "height": 1080,
+        "transparent": true
+      },
+      "audio": {
+        "url": "https://about0122.github.io/streamfx-library/assets/pulse.wav",
+        "path": "pulse.wav",
+        "mime": "audio/wav",
+        "bytes": 96044,
+        "sha256": "51430096bd165c8b8793b278a400f6d4236a7261a93564341ba2998ee200a053",
+        "durationMs": 2000
+      },
+      "rights": {
+        "license": "CC0-1.0",
+        "author": "核能棒素材庫原創測試",
+        "permission": "原創測試素材；可於直播使用與分享"
+      },
+      "downloadUrl": "https://about0122.github.io/streamfx-library/assets/pulse.zip"
+    },
+    {
+      "id": "original-alert",
+      "version": "1.0.0",
+      "name": "警示訊號",
+      "description": "琥珀色六角警示框與脈動光帶。",
+      "source": "original-demo",
+      "category": "提醒",
+      "trigger": "警報",
+      "thumbnail": {
+        "url": "https://about0122.github.io/streamfx-library/assets/alert.png",
+        "path": "alert.png",
+        "mime": "image/png",
+        "bytes": 11423,
+        "sha256": "36b3781d7b0a85c401ead2f1d23f1ead2d8c893289f52249d204d90cb0ba820d"
+      },
+      "media": {
+        "url": "https://about0122.github.io/streamfx-library/assets/alert.webm",
+        "path": "alert.webm",
+        "mime": "video/webm",
+        "bytes": 313441,
+        "sha256": "78aeffead87c41faa9c0000b9fcfa0eb59735aa42ee1efb5bb9d56e6cecbdc1b",
+        "durationMs": 2000,
+        "width": 1920,
+        "height": 1080,
+        "transparent": true
+      },
+      "audio": {
+        "url": "https://about0122.github.io/streamfx-library/assets/alert.wav",
+        "path": "alert.wav",
+        "mime": "audio/wav",
+        "bytes": 96044,
+        "sha256": "dd75b7a49eb597cd35455073025d8947c14fe0cda3f4ca4e7f5df3655422f157",
+        "durationMs": 2000
+      },
+      "rights": {
+        "license": "CC0-1.0",
+        "author": "核能棒素材庫原創測試",
+        "permission": "原創測試素材；可於直播使用與分享"
+      },
+      "downloadUrl": "https://about0122.github.io/streamfx-library/assets/alert.zip"
+    },
+    {
+      "id": "original-atom",
+      "version": "1.0.0",
+      "name": "原子閃耀",
+      "description": "三軸環繞的亮藍原子軌道與核心點亮。",
+      "source": "original-demo",
+      "category": "科普",
+      "trigger": "科普",
+      "thumbnail": {
+        "url": "https://about0122.github.io/streamfx-library/assets/atom.png",
+        "path": "atom.png",
+        "mime": "image/png",
+        "bytes": 19237,
+        "sha256": "61653e70b88d94ee4dc5744bc7ddb9901c767119ff38d23107e1342d3e48367f"
+      },
+      "media": {
+        "url": "https://about0122.github.io/streamfx-library/assets/atom.webm",
+        "path": "atom.webm",
+        "mime": "video/webm",
+        "bytes": 181752,
+        "sha256": "b80899d7f56c061ecb76b56da0691f547d7a5dbad5669cb0c502a57765c74e72",
+        "durationMs": 2000,
+        "width": 1920,
+        "height": 1080,
+        "transparent": true
+      },
+      "audio": {
+        "url": "https://about0122.github.io/streamfx-library/assets/atom.wav",
+        "path": "atom.wav",
+        "mime": "audio/wav",
+        "bytes": 96044,
+        "sha256": "bd16748ddb8130d4aedf17f41c93b45a007eef6880bb63494fcc73fdda71af9b",
+        "durationMs": 2000
+      },
+      "rights": {
+        "license": "CC0-1.0",
+        "author": "核能棒素材庫原創測試",
+        "permission": "原創測試素材；可於直播使用與分享"
+      },
+      "downloadUrl": "https://about0122.github.io/streamfx-library/assets/atom.zip"
+    }
+  ]
+}
